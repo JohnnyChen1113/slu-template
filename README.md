@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SLU Template
 
-## Getting Started
+A clean, academic-style Next.js template inspired by [Saint Louis University](https://www.slu.edu/)'s design language.
 
-First, run the development server:
+## Features
+
+- **Academic Typography**: Source Serif 4 (headings) + Inter (body) + JetBrains Mono (code)
+- **SLU Blue Color System**: `#003DA5` primary with carefully paired grays and accents
+- **High Contrast**: 7:1+ contrast ratio, WCAG AAA compliant
+- **Light & Dark Mode**: Full dark mode support with semantic color tokens
+- **shadcn/ui Components**: Pre-configured with the SLU academic theme
+- **Tailwind CSS 4**: Latest version with CSS custom properties
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org/) — React framework
+- [Tailwind CSS 4](https://tailwindcss.com/) — Utility-first CSS
+- [shadcn/ui](https://ui.shadcn.com/) — UI components (Button, Card, Input, Label, Badge, etc.)
+- [TypeScript](https://www.typescriptlang.org/) — Type safety
+
+## Quick Start
 
 ```bash
+git clone https://github.com/JohnnyChen1113/slu-template.git
+cd slu-template
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Design Tokens
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All colors are defined as CSS custom properties in `src/app/globals.css`:
 
-## Learn More
+| Token | Light | Purpose |
+|-------|-------|---------|
+| `--primary` | `#003DA5` | SLU Blue — buttons, links, accents |
+| `--foreground` | `#1a1a2e` | Primary text |
+| `--muted-foreground` | `#4a4a6a` | Secondary text |
+| `--background` | `#ffffff` | Page background |
+| `--secondary` | `#f7f8fa` | Subtle backgrounds |
+| `--accent` | `#f0f4fa` | Blue-tinted backgrounds |
+| `--border` | `#e2e5eb` | Borders and dividers |
+| `--success` | `#0f7b3f` | Success states |
+| `--destructive` | `#c41e3a` | Error states |
 
-To learn more about Next.js, take a look at the following resources:
+## Adding More shadcn/ui Components
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx shadcn@latest add dialog
+npx shadcn@latest add select
+npx shadcn@latest add textarea
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Components will automatically inherit the SLU theme.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
